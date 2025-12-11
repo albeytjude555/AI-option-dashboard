@@ -1,0 +1,5 @@
+{
+  "name": "Copy of KiteAlgo-X: AI Options Dashboard",
+  "description": "A professional-grade algorithmic trading dashboard simulation for Options. Features live simulated option chains, real-time feature engineering (Greeks, IV), dry-run execution, and Gemini-powered market analysis signals.",
+  "requestFramePermissions": []
+}
